@@ -1,0 +1,489 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Анна Попова",
+      "email": "анна.попова@example.com",
+      "amount": 11086,
+      "status": "В работе",
+      "createdAt": "2026-02-22T16:20:40.368883"
+    },
+    {
+      "id": 2,
+      "customerName": "Никита Орлов",
+      "email": "никита.орлов@example.com",
+      "amount": 7368,
+      "status": "В работе",
+      "createdAt": "2026-02-22T02:59:40.368883"
+    },
+    {
+      "id": 3,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 6832,
+      "status": "В работе",
+      "createdAt": "2026-02-21T12:07:40.368883"
+    },
+    {
+      "id": 4,
+      "customerName": "Никита Орлов",
+      "email": "никита.орлов@example.com",
+      "amount": 29021,
+      "status": "Новый",
+      "createdAt": "2026-01-20T15:58:40.368883"
+    },
+    {
+      "id": 5,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 42319,
+      "status": "В работе",
+      "createdAt": "2026-02-22T00:35:40.368883"
+    },
+    {
+      "id": 6,
+      "customerName": "Сергей Волков",
+      "email": "сергей.волков@example.com",
+      "amount": 4449,
+      "status": "Завершен",
+      "createdAt": "2026-02-23T01:18:40.368883"
+    },
+    {
+      "id": 7,
+      "customerName": "Алексей Иванов",
+      "email": "алексей.иванов@example.com",
+      "amount": 20179,
+      "status": "В работе",
+      "createdAt": "2026-01-22T15:36:40.368883"
+    },
+    {
+      "id": 8,
+      "customerName": "Дмитрий Кузнецов",
+      "email": "дмитрий.кузнецов@example.com",
+      "amount": 37917,
+      "status": "Завершен",
+      "createdAt": "2026-02-14T15:35:40.368883"
+    },
+    {
+      "id": 9,
+      "customerName": "Елена Павлова",
+      "email": "елена.павлова@example.com",
+      "amount": 43071,
+      "status": "Новый",
+      "createdAt": "2026-02-19T01:27:40.368883"
+    },
+    {
+      "id": 10,
+      "customerName": "Мария Смирнова",
+      "email": "мария.смирнова@example.com",
+      "amount": 38186,
+      "status": "Новый",
+      "createdAt": "2026-02-12T03:29:40.368883"
+    },
+    {
+      "id": 11,
+      "customerName": "Никита Орлов",
+      "email": "никита.орлов@example.com",
+      "amount": 29222,
+      "status": "Завершен",
+      "createdAt": "2026-01-27T00:13:40.368883"
+    },
+    {
+      "id": 12,
+      "customerName": "Ольга Морозова",
+      "email": "ольга.морозова@example.com",
+      "amount": 24896,
+      "status": "Новый",
+      "createdAt": "2026-01-06T13:28:40.368883"
+    },
+    {
+      "id": 13,
+      "customerName": "Роман Захаров",
+      "email": "роман.захаров@example.com",
+      "amount": 17197,
+      "status": "Новый",
+      "createdAt": "2026-02-06T02:41:40.368883"
+    },
+    {
+      "id": 14,
+      "customerName": "Артём Егоров",
+      "email": "артем.егоров@example.com",
+      "amount": 23710,
+      "status": "В работе",
+      "createdAt": "2026-02-07T00:08:40.368883"
+    },
+    {
+      "id": 15,
+      "customerName": "Мария Смирнова",
+      "email": "мария.смирнова@example.com",
+      "amount": 34750,
+      "status": "Завершен",
+      "createdAt": "2026-01-08T09:03:40.368883"
+    },
+    {
+      "id": 16,
+      "customerName": "Артём Егоров",
+      "email": "артем.егоров@example.com",
+      "amount": 33244,
+      "status": "В работе",
+      "createdAt": "2026-01-14T16:24:40.368883"
+    },
+    {
+      "id": 17,
+      "customerName": "Никита Орлов",
+      "email": "никита.орлов@example.com",
+      "amount": 38753,
+      "status": "Завершен",
+      "createdAt": "2026-01-04T08:51:40.368883"
+    },
+    {
+      "id": 18,
+      "customerName": "Алина Федорова",
+      "email": "алина.федорова@example.com",
+      "amount": 24149,
+      "status": "В работе",
+      "createdAt": "2026-01-19T05:08:40.368883"
+    },
+    {
+      "id": 19,
+      "customerName": "Полина Белова",
+      "email": "полина.белова@example.com",
+      "amount": 7333,
+      "status": "Завершен",
+      "createdAt": "2026-01-25T20:30:40.368883"
+    },
+    {
+      "id": 20,
+      "customerName": "Мария Смирнова",
+      "email": "мария.смирнова@example.com",
+      "amount": 5176,
+      "status": "В работе",
+      "createdAt": "2026-02-05T22:36:40.368883"
+    },
+    {
+      "id": 21,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 30405,
+      "status": "Новый",
+      "createdAt": "2026-01-31T21:50:40.368883"
+    },
+    {
+      "id": 22,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 31457,
+      "status": "В работе",
+      "createdAt": "2026-01-17T15:41:40.368883"
+    },
+    {
+      "id": 23,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 15500,
+      "status": "Завершен",
+      "createdAt": "2026-02-16T19:57:40.368883"
+    },
+    {
+      "id": 24,
+      "customerName": "Сергей Волков",
+      "email": "сергей.волков@example.com",
+      "amount": 26821,
+      "status": "Завершен",
+      "createdAt": "2026-01-25T17:02:40.368883"
+    },
+    {
+      "id": 25,
+      "customerName": "Ольга Морозова",
+      "email": "ольга.морозова@example.com",
+      "amount": 27522,
+      "status": "В работе",
+      "createdAt": "2025-12-31T14:20:40.368883"
+    },
+    {
+      "id": 26,
+      "customerName": "Сергей Волков",
+      "email": "сергей.волков@example.com",
+      "amount": 37259,
+      "status": "Новый",
+      "createdAt": "2026-01-30T07:29:40.368883"
+    },
+    {
+      "id": 27,
+      "customerName": "Артём Егоров",
+      "email": "артем.егоров@example.com",
+      "amount": 26132,
+      "status": "Завершен",
+      "createdAt": "2026-02-16T17:01:40.368883"
+    },
+    {
+      "id": 28,
+      "customerName": "Алексей Иванов",
+      "email": "алексей.иванов@example.com",
+      "amount": 16401,
+      "status": "В работе",
+      "createdAt": "2026-02-25T03:19:40.368883"
+    },
+    {
+      "id": 29,
+      "customerName": "Елена Павлова",
+      "email": "елена.павлова@example.com",
+      "amount": 13150,
+      "status": "Новый",
+      "createdAt": "2026-02-25T14:46:40.368883"
+    },
+    {
+      "id": 30,
+      "customerName": "Никита Орлов",
+      "email": "никита.орлов@example.com",
+      "amount": 25399,
+      "status": "В работе",
+      "createdAt": "2026-02-05T14:28:40.368883"
+    },
+    {
+      "id": 31,
+      "customerName": "Полина Белова",
+      "email": "полина.белова@example.com",
+      "amount": 34983,
+      "status": "Завершен",
+      "createdAt": "2026-01-14T21:25:40.368883"
+    },
+    {
+      "id": 32,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 31126,
+      "status": "Завершен",
+      "createdAt": "2026-01-06T21:21:40.368883"
+    },
+    {
+      "id": 33,
+      "customerName": "Никита Орлов",
+      "email": "никита.орлов@example.com",
+      "amount": 26914,
+      "status": "В работе",
+      "createdAt": "2026-01-31T15:42:40.368883"
+    },
+    {
+      "id": 34,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 27443,
+      "status": "Новый",
+      "createdAt": "2026-02-21T12:44:40.368883"
+    },
+    {
+      "id": 35,
+      "customerName": "Алексей Иванов",
+      "email": "алексей.иванов@example.com",
+      "amount": 8404,
+      "status": "Новый",
+      "createdAt": "2026-02-22T16:12:40.368883"
+    },
+    {
+      "id": 36,
+      "customerName": "Елена Павлова",
+      "email": "елена.павлова@example.com",
+      "amount": 11113,
+      "status": "В работе",
+      "createdAt": "2025-12-27T07:33:40.368883"
+    },
+    {
+      "id": 37,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 5808,
+      "status": "Завершен",
+      "createdAt": "2026-01-17T07:03:40.368883"
+    },
+    {
+      "id": 38,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 17731,
+      "status": "Завершен",
+      "createdAt": "2026-01-18T07:42:40.368883"
+    },
+    {
+      "id": 39,
+      "customerName": "Мария Смирнова",
+      "email": "мария.смирнова@example.com",
+      "amount": 8759,
+      "status": "Завершен",
+      "createdAt": "2026-01-27T03:42:40.368883"
+    },
+    {
+      "id": 40,
+      "customerName": "Дмитрий Кузнецов",
+      "email": "дмитрий.кузнецов@example.com",
+      "amount": 6828,
+      "status": "Новый",
+      "createdAt": "2026-01-09T08:25:40.368883"
+    },
+    {
+      "id": 41,
+      "customerName": "Дмитрий Кузнецов",
+      "email": "дмитрий.кузнецов@example.com",
+      "amount": 32566,
+      "status": "Завершен",
+      "createdAt": "2026-02-15T03:11:40.368883"
+    },
+    {
+      "id": 42,
+      "customerName": "Екатерина Соколова",
+      "email": "екатерина.соколова@example.com",
+      "amount": 35819,
+      "status": "В работе",
+      "createdAt": "2026-01-12T01:14:40.368883"
+    },
+    {
+      "id": 43,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 35810,
+      "status": "Новый",
+      "createdAt": "2026-01-15T16:28:40.368883"
+    },
+    {
+      "id": 44,
+      "customerName": "Полина Белова",
+      "email": "полина.белова@example.com",
+      "amount": 18312,
+      "status": "В работе",
+      "createdAt": "2025-12-29T13:50:40.368883"
+    },
+    {
+      "id": 45,
+      "customerName": "Роман Захаров",
+      "email": "роман.захаров@example.com",
+      "amount": 15800,
+      "status": "В работе",
+      "createdAt": "2026-01-07T02:51:40.368883"
+    },
+    {
+      "id": 46,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 15817,
+      "status": "В работе",
+      "createdAt": "2026-01-06T12:21:40.368883"
+    },
+    {
+      "id": 47,
+      "customerName": "Екатерина Соколова",
+      "email": "екатерина.соколова@example.com",
+      "amount": 27459,
+      "status": "В работе",
+      "createdAt": "2026-02-11T12:39:40.368883"
+    },
+    {
+      "id": 48,
+      "customerName": "Ольга Морозова",
+      "email": "ольга.морозова@example.com",
+      "amount": 24502,
+      "status": "В работе",
+      "createdAt": "2026-02-24T10:42:40.368883"
+    },
+    {
+      "id": 49,
+      "customerName": "Дмитрий Кузнецов",
+      "email": "дмитрий.кузнецов@example.com",
+      "amount": 13890,
+      "status": "В работе",
+      "createdAt": "2026-02-03T04:21:40.368883"
+    },
+    {
+      "id": 50,
+      "customerName": "Артём Егоров",
+      "email": "артем.егоров@example.com",
+      "amount": 24106,
+      "status": "Завершен",
+      "createdAt": "2026-02-02T16:58:40.368883"
+    },
+    {
+      "id": 51,
+      "customerName": "Мария Смирнова",
+      "email": "мария.смирнова@example.com",
+      "amount": 16066,
+      "status": "В работе",
+      "createdAt": "2026-02-04T12:42:40.368883"
+    },
+    {
+      "id": 52,
+      "customerName": "Елена Павлова",
+      "email": "елена.павлова@example.com",
+      "amount": 41194,
+      "status": "Завершен",
+      "createdAt": "2026-01-25T22:50:40.368883"
+    },
+    {
+      "id": 53,
+      "customerName": "Роман Захаров",
+      "email": "роман.захаров@example.com",
+      "amount": 43348,
+      "status": "Новый",
+      "createdAt": "2026-01-14T15:14:40.368883"
+    },
+    {
+      "id": 54,
+      "customerName": "Сергей Волков",
+      "email": "сергей.волков@example.com",
+      "amount": 14262,
+      "status": "В работе",
+      "createdAt": "2026-02-14T05:22:40.368883"
+    },
+    {
+      "id": 55,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 22991,
+      "status": "Новый",
+      "createdAt": "2025-12-26T19:47:40.368883"
+    },
+    {
+      "id": 56,
+      "customerName": "Ольга Морозова",
+      "email": "ольга.морозова@example.com",
+      "amount": 27505,
+      "status": "В работе",
+      "createdAt": "2026-02-19T20:02:40.368883"
+    },
+    {
+      "id": 57,
+      "customerName": "Алексей Иванов",
+      "email": "алексей.иванов@example.com",
+      "amount": 9525,
+      "status": "Новый",
+      "createdAt": "2026-01-19T04:21:40.368883"
+    },
+    {
+      "id": 58,
+      "customerName": "Максим Новиков",
+      "email": "максим.новиков@example.com",
+      "amount": 10779,
+      "status": "В работе",
+      "createdAt": "2026-01-18T03:30:40.368883"
+    },
+    {
+      "id": 59,
+      "customerName": "Артём Егоров",
+      "email": "артем.егоров@example.com",
+      "amount": 24164,
+      "status": "Новый",
+      "createdAt": "2026-01-21T15:11:40.368883"
+    },
+    {
+      "id": 60,
+      "customerName": "Иван Петров",
+      "email": "иван.петров@example.com",
+      "amount": 43777,
+      "status": "Новый",
+      "createdAt": "2026-01-09T14:45:40.368883"
+    }
+  ],
+  "stats": {
+    "totalOrders": 60,
+    "revenue": 382400,
+    "activeCustomers": 15
+  }
+}
